@@ -1,0 +1,6 @@
+@Evintify_HostAddress = http://localhost:5266
+
+GET {{Evintify_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

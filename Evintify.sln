@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Evintify", "Evintify.csproj", "{557389C2-85A2-47B1-9E53-B59B7B94D56A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{557389C2-85A2-47B1-9E53-B59B7B94D56A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{557389C2-85A2-47B1-9E53-B59B7B94D56A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{557389C2-85A2-47B1-9E53-B59B7B94D56A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{557389C2-85A2-47B1-9E53-B59B7B94D56A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2DC9C6C4-3905-475A-8BC3-3421620C421E}
+	EndGlobalSection
+EndGlobal
